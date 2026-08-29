@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="500" height="220">
+  <defs>
+    <linearGradient id="bgCircle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="100%" stop-color="#E85D2C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon: circle with whisk / spoon-fork motif -->
+  <g transform="translate(60,110)">
+    <circle cx="0" cy="0" r="52" fill="url(#bgCircle)"/>
+
+    <!-- Chef hat simplified -->
+    <g fill="#FFF8EF">
+      <path d="M -20 8
+               C -26 -10, -18 -26, -2 -30
+               C 2 -38, 14 -38, 18 -30
+               C 34 -26, 40 -10, 34 8
+               C 34 14, 30 16, 26 16
+               L -22 16
+               C -26 16, -20 14, -20 8 Z"/>
+      <rect x="-22" y="16" width="46" height="9" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="140" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#3A2A20" font-weight="bold">Mimi</text>
+  <text x="140" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#E85D2C" font-weight="bold">Kitchen</text>
+
+  <!-- Small tagline underline flourish -->
+  <path d="M 140 165 Q 220 178 300 165" stroke="#E85D2C" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
